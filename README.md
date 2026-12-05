@@ -1,14 +1,31 @@
 # NAMP
 
-**Gestor de bases de datos MySQL y MariaDB para Windows**, hecho desde cero. Rápido, en español (también en inglés) y pensado para el trabajo diario con bases de producción.
+**Gestor de bases de datos para Windows: MySQL, MariaDB, SQL Server y Oracle**, hecho desde cero. Rápido, en español (también en inglés) y pensado para el trabajo diario con bases de producción.
 
-![Inicio de NAMP](capturas/inicio.png)
+![Inicio de NAMP con MariaDB, SQL Server y Oracle](capturas/inicio.png)
 
 <p align="center">
   <a href="https://github.com/AurioWch/Namp-releases/releases/latest/download/NAMP-Setup.exe"><b>⬇ Descargar NAMP-Setup.exe</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/AurioWch/Namp-releases/releases">Todas las versiones</a>
 </p>
+
+## Motores
+
+| | MySQL / MariaDB | SQL Server | Oracle |
+|---|:---:|:---:|:---:|
+| Versiones | MySQL 5.7 · 8 · 9 / MariaDB 10 · 11 | 2016 – 2025 | 12c – 26ai |
+| Lateral, tablas, editar datos, DDL | ✔ | ✔ | ✔ |
+| Editor SQL (autocompletado, varias sentencias, cancelar) | ✔ | ✔ (lotes con `GO`) | ✔ (PL/SQL, `DBMS_OUTPUT`) |
+| Exportar e informes | ✔ | ✔ | ✔ |
+| Procesos y variables del servidor | ✔ | ✔ | ✔ |
+| Diseñador de tablas y constructor visual | ✔ | ✔ | próximamente |
+| Respaldos y restauración | ✔ | ✔ (también `.bak`) | próximamente |
+| «Explicar» y asesor de índices | ✔ | próximamente | próximamente |
+
+NAMP detecta solo los motores instalados en tu equipo (XAMPP, Laragon, instancias de SQL Server, Oracle Database Free/XE) y te deja crear la conexión con un clic.
+
+![Elegir el tipo de conexión: MySQL, MariaDB, SQL Server u Oracle](capturas/motores.png)
 
 ## Qué puede hacer
 
@@ -23,6 +40,12 @@
 
 ### Editor SQL
 ![Editor SQL con resultados](capturas/consulta.png)
+
+### SQL Server
+![Consulta en SQL Server con TOP y resultados](capturas/sqlserver.png)
+
+### Oracle
+![SQL y un bloque PL/SQL en el mismo editor de Oracle](capturas/oracle.png)
 
 ### Constructor visual
 ![Constructor visual con tres tablas unidas](capturas/constructor.png)
@@ -56,8 +79,12 @@ Todo queda en tu equipo. Las contraseñas de las conexiones se guardan cifradas 
 
 ## Requisitos
 
-Windows 10 u 11 (64 bits) y un servidor MySQL o MariaDB, local (XAMPP, Laragon…) o remoto.
+Windows 10 u 11 (64 bits) y un servidor, local o remoto:
+
+- **MySQL o MariaDB** (XAMPP, Laragon, MySQL Server…).
+- **SQL Server** 2016 o más nuevo (también Express y Developer).
+- **Oracle** 12c o más nuevo (Database Free, XE, Standard o Enterprise; también en AWS RDS). No hace falta instalar Oracle Instant Client. Por ahora sin conexión cifrada (TCPS), así que Oracle Autonomous Database en la nube aún no.
 
 ---
 
-Este repositorio solo contiene los instaladores. Las capturas usan una base de datos de ejemplo.
+Este repositorio solo contiene los instaladores. Las capturas usan bases de datos de ejemplo.
