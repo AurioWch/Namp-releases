@@ -36,7 +36,7 @@ NAMP detecta solo los motores instalados en tu equipo (XAMPP, Laragon, instancia
 - **Reemplazar una base con un archivo SQL** en un paso (respaldo automático incluido). Si el archivo viene de MySQL 8 y tu servidor es MariaDB, o al revés, **corrige solo lo que no es compatible**, sin tocar los datos.
 - **Respaldos**, **informes** en PDF, Excel y HTML (también programados) y exportar a Excel, CSV, JSON o SQL.
 - **Diseñador de tablas**, procesos y variables del servidor, y búsqueda de todo con `Ctrl+K`.
-- **A tu gusto**: modos claro, oscuro, gris y cristal, 8 paletas de color y barra compacta.
+- **A tu gusto**: modos claro, oscuro, gris y cristal, **temas Tinta, One Dark y Tinta oscura**, 8 paletas de color, barra compacta y paneles que se deslizan.
 
 ### Editor SQL
 ![Editor SQL con resultados](capturas/consulta.png)
@@ -56,8 +56,23 @@ NAMP detecta solo los motores instalados en tu equipo (XAMPP, Laragon, instancia
 ### Reemplazar con un archivo SQL
 ![Revisión de compatibilidad de un archivo de MySQL 8 antes de cargarlo en MariaDB](capturas/reemplazar.png)
 
+### Temas
+Tres temas con su propio color y resaltado de SQL, además de los modos de siempre. Se eligen en **Configuración › Temas** o en **Ver › Temas**.
+
+**Tinta**: minimalista, blanco y negro.
+![Tema Tinta](capturas/tema-tinta.png)
+
+**One Dark**: azul, con la sintaxis en colores.
+![Tema One Dark](capturas/tema-onedark.png)
+
+**Tinta oscura**: grises con acento blanco.
+![Tema Tinta oscura](capturas/tema-tintaoscura.png)
+
 ### Configuración
-![Idioma, modos y barra de botones](capturas/configuracion.png)
+![Modos, temas y barra de botones](capturas/temas.png)
+
+### Pantalla de carga
+<p align="center"><img src="capturas/carga.png" width="480" alt="Pantalla de carga de NAMP"></p>
 
 ### Tu perfil y tu actividad
 ![Perfil local con la actividad de las últimas semanas](capturas/perfil.png)
@@ -84,6 +99,14 @@ Windows 10 u 11 (64 bits) y un servidor, local o remoto:
 - **MySQL o MariaDB** (XAMPP, Laragon, MySQL Server…).
 - **SQL Server** 2016 o más nuevo (también Express y Developer).
 - **Oracle** 12c o más nuevo (Database Free, XE, Standard o Enterprise; también en AWS RDS). No hace falta instalar Oracle Instant Client. Por ahora sin conexión cifrada (TCPS), así que Oracle Autonomous Database en la nube aún no.
+
+## Apoyar el proyecto
+
+NAMP es gratis y lo hago en mi tiempo libre. Si te sirve y quieres apoyarlo, puedes invitarme un café ☕ con **Yape** (Perú). Es totalmente voluntario: NAMP funciona completo igual.
+
+<p align="center"><img src="capturas/yape.png" width="260" alt="QR de Yape para donaciones"></p>
+
+También ayuda mucho contar a otros que existe o avisar si algo falla. ¡Gracias!
 
 ---
 
